@@ -1,0 +1,15 @@
+# Standart pylintrc.toml for my projects.
+
+[tool.pylint.main]
+disable = [
+    "fixme",
+    "missing-module-docstring",
+    "missing-function-docstring",
+    # Often exceptions or similar are captured here too, which raises a lot of
+    # unnecessary errors.
+    "too-few-public-methods",
+]
+enable = [
+    "useless-suppression"
+]
+recursive=true
