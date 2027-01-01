@@ -1,0 +1,13 @@
+server_id: 1588186788688560260
+staff_log_channel_id: 1588300405299745019
+practice_category_id: 1588200204656451668
+staff_roles:
+  administrator:        1588198003842486354
+  staff:                1588200897434091572
+languages:
+  # IDs for the roles and channels are automatically searched when the bot is
+  # first started. Only teacher role IDs are required.
+  1588208416159961239: cantonese
+  1588207614314020976: german
+  1588209851090079796: japanese
+  1588209965707821189: mandarin-chinese
